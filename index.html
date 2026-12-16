@@ -1,0 +1,1278 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="aaradesk-api-url" content="https://api.aaradesk.com/v1" />
+    <title>
+      AaraDesk — From Site Measurement to Factory Cutlist in 60 Seconds
+    </title>
+    <meta
+      name="description"
+      content="The All-in-One Workshop Operating System for Indian Modular Furniture Manufacturers & Interior Contractors. Parametric Estimator, 2D Sheet Nesting, Tamil & Kannada Carpenter Queue, and GST Invoicing."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ["Inter", "sans-serif"] },
+            colors: {
+              brand: {
+                teal: "#0D9488",
+                tealDark: "#0F766E",
+                slate: "#0F172A",
+                teak: "#D97706",
+                teakLight: "#FEF3C7",
+                mint: "#F0FDFA",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-white text-slate-900 antialiased selection:bg-teal-100 selection:text-teal-900"
+  >
+    <!-- TOP FOUNDING PILOT BANNER -->
+    <div
+      class="bg-slate-900 text-white text-xs sm:text-sm py-2.5 px-4 text-center font-medium"
+    >
+      <span
+        class="inline-block bg-amber-500 text-slate-950 font-bold px-2 py-0.5 rounded mr-2 uppercase tracking-wide text-[11px]"
+        >Founding Pilot</span
+      >
+      Get 30 Days Free + Free Master Rate Card Setup (We load your plywood,
+      laminate &amp; hardware rates for you).
+      <a
+        href="#book-demo"
+        class="underline text-teal-300 hover:text-teal-200 ml-1 font-semibold"
+        >Claim Offer &rarr;</a
+      >
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <header
+      class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between"
+      >
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2.5">
+          <div
+            class="w-9 h-9 rounded-lg bg-brand-teal flex items-center justify-center text-white shadow-sm"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              viewBox="0 0 24 24"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M3 9h18M9 21V9" />
+            </svg>
+          </div>
+          <span class="text-xl font-extrabold tracking-tight text-slate-900"
+            >Aara<span class="text-brand-teal">Desk</span></span
+          >
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav
+          class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600"
+        >
+          <a href="#features" class="hover:text-brand-teal transition"
+            >Features</a
+          >
+          <a href="#how-it-works" class="hover:text-brand-teal transition"
+            >How It Works</a
+          >
+          <a href="#carpenter-queue" class="hover:text-brand-teal transition"
+            >Shop-Floor Queue</a
+          >
+          <a href="#pricing" class="hover:text-brand-teal transition"
+            >Pricing</a
+          >
+          <a href="#faq" class="hover:text-brand-teal transition">FAQ</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-3">
+          <a
+            href="#book-demo"
+            class="hidden sm:inline-flex px-4 py-2 text-sm font-semibold text-slate-700 hover:text-slate-900 border border-slate-300 rounded-lg transition"
+          >
+            Watch Demo
+          </a>
+          <a
+            href="#book-demo"
+            class="px-4 py-2 text-sm font-semibold text-white bg-brand-teal hover:bg-brand-tealDark rounded-lg shadow-sm transition"
+          >
+            Start 30-Day Free Pilot
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section
+      class="relative overflow-hidden bg-gradient-to-b from-brand-mint/70 via-white to-white pt-14 pb-20 lg:pt-20 lg:pb-24"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div
+          class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-semibold mb-6"
+        >
+          <span class="w-2 h-2 rounded-full bg-brand-teal animate-pulse"></span>
+          Built for Modular Workshops &amp; Interior Contractors
+        </div>
+
+        <h1
+          class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 max-w-4xl mx-auto leading-[1.12]"
+        >
+          From Site Measurement to
+          <span class="text-brand-teal">Factory Cutlist</span> in 60 Seconds.
+        </h1>
+
+        <p
+          class="mt-6 text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed"
+        >
+          The All-in-One Workshop Operating System for Indian Modular Furniture
+          Manufacturers &amp; Interior Studios. Turn Feet/Inches measurements
+          into instant client GST quotes, 8&times;4 ft 2D sheet nesting
+          diagrams, and Tamil &amp; Kannada carpenter cut queues—with zero
+          AutoCAD required.
+        </p>
+
+        <!-- Hero CTAs -->
+        <div
+          class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4"
+        >
+          <a
+            href="#book-demo"
+            class="w-full sm:w-auto px-7 py-3.5 text-base font-bold text-white bg-brand-teal hover:bg-brand-tealDark rounded-xl shadow-md transition"
+          >
+            Start 30-Day Free Pilot
+          </a>
+          <a
+            href="#how-it-works"
+            class="w-full sm:w-auto px-7 py-3.5 text-base font-bold text-slate-800 bg-white hover:bg-slate-50 border border-slate-300 rounded-xl shadow-sm transition flex items-center justify-center gap-2"
+          >
+            <svg
+              class="w-5 h-5 text-brand-teal"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"
+              />
+            </svg>
+            See How It Works
+          </a>
+        </div>
+
+        <!-- Trust Strip -->
+        <div
+          class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-slate-600"
+        >
+          <span class="flex items-center gap-1.5"
+            ><span class="text-amber-500">&#9733;</span> Zero-CAD Required</span
+          >
+          <span class="hidden sm:inline text-slate-300">&bull;</span>
+          <span class="flex items-center gap-1.5"
+            ><span class="text-amber-500">&#9733;</span> Save 3–5 Plywood Sheets
+            per Job</span
+          >
+          <span class="hidden sm:inline text-slate-300">&bull;</span>
+          <span class="flex items-center gap-1.5"
+            ><span class="text-amber-500">&#9733;</span> English,
+            &#2980;&#2990;&#3007;&#2996;&#3021; &amp;
+            &#3221;&#3240;&#3277;&#3240;&#3233; Shop Floor</span
+          >
+        </div>
+
+        <!-- INTERACTIVE LIVE DASHBOARD PREVIEW CARD -->
+        <div
+          class="mt-14 max-w-5xl mx-auto bg-white rounded-2xl border border-slate-200 shadow-2xl overflow-hidden text-left"
+        >
+          <!-- Browser Top Bar -->
+          <div class="bg-slate-900 px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+              <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+              <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+              <span class="ml-3 text-xs text-slate-400 font-mono"
+                >aaradesk.com/projects/PRJ-2026-014</span
+              >
+            </div>
+            <span class="text-xs font-semibold text-teal-400"
+              >Live Parametric Preview</span
+            >
+          </div>
+
+          <!-- 3-Pane App UI Mockup -->
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 divide-y lg:divide-y-0 lg:divide-x divide-slate-200"
+          >
+            <!-- Left: Parametric Configurator -->
+            <div class="lg:col-span-4 p-5 bg-slate-50/70 space-y-4">
+              <div class="flex items-center justify-between">
+                <h3 class="text-sm font-bold text-slate-900">
+                  Parametric Unit Configurator
+                </h3>
+                <span
+                  class="text-[11px] font-semibold px-2 py-0.5 rounded bg-teal-100 text-teal-800"
+                  >Ft / In</span
+                >
+              </div>
+              <div class="grid grid-cols-3 gap-2 text-xs">
+                <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                  <span class="text-slate-400 block text-[10px]">Width</span>
+                  <span class="font-bold text-slate-900 text-sm">7' 6"</span>
+                </div>
+                <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                  <span class="text-slate-400 block text-[10px]">Height</span>
+                  <span class="font-bold text-slate-900 text-sm">7' 0"</span>
+                </div>
+                <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                  <span class="text-slate-400 block text-[10px]">Depth</span>
+                  <span class="font-bold text-slate-900 text-sm">2' 0"</span>
+                </div>
+              </div>
+              <div
+                class="bg-white p-3 rounded-lg border border-slate-200 text-xs space-y-1.5"
+              >
+                <div class="flex justify-between">
+                  <span class="text-slate-500">Unit Type:</span
+                  ><span class="font-semibold text-slate-900"
+                    >3-Door Hinged Wardrobe</span
+                  >
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500">Carcass:</span
+                  ><span class="font-semibold text-slate-900"
+                    >18mm BWP Marine Ply</span
+                  >
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500">Edge Band:</span
+                  ><span class="font-semibold text-teal-700"
+                    >2.0mm Auto-Deducted</span
+                  >
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500">Internal Drawers:</span
+                  ><span class="font-semibold text-slate-900"
+                    >2 Nos (12mm BWP)</span
+                  >
+                </div>
+              </div>
+              <div class="pt-1 flex items-center justify-between text-xs">
+                <span class="text-slate-500">Client Quote (GST Incl.)</span>
+                <span class="text-base font-extrabold text-slate-900"
+                  >&#8377;68,450</span
+                >
+              </div>
+            </div>
+
+            <!-- Center: 2D Sheet Nesting Optimizer -->
+            <div class="lg:col-span-5 p-5 bg-white space-y-3">
+              <div class="flex items-center justify-between">
+                <h3 class="text-sm font-bold text-slate-900">
+                  2D Sheet Nesting (8&times;4 ft / 2440&times;1220mm)
+                </h3>
+                <span
+                  class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded"
+                  >95.8% Yield</span
+                >
+              </div>
+              <!-- SVG Nesting Diagram -->
+              <div
+                class="border-2 border-amber-700/40 bg-amber-50/60 rounded-lg p-3"
+              >
+                <svg viewBox="0 0 360 180" class="w-full h-auto">
+                  <rect
+                    x="2"
+                    y="2"
+                    width="356"
+                    height="176"
+                    fill="#FEF3C7"
+                    stroke="#B45309"
+                    stroke-width="1.5"
+                    rx="3"
+                  />
+                  <!-- Shutters -->
+                  <rect
+                    x="8"
+                    y="8"
+                    width="165"
+                    height="52"
+                    fill="#FDE68A"
+                    stroke="#92400E"
+                    stroke-width="1"
+                  />
+                  <text
+                    x="90"
+                    y="37"
+                    font-size="9"
+                    font-weight="bold"
+                    fill="#78350F"
+                    text-anchor="middle"
+                  >
+                    W-SHTR-1 (2096 &times; 757 mm)
+                  </text>
+                  <rect
+                    x="8"
+                    y="64"
+                    width="165"
+                    height="52"
+                    fill="#FDE68A"
+                    stroke="#92400E"
+                    stroke-width="1"
+                  />
+                  <text
+                    x="90"
+                    y="93"
+                    font-size="9"
+                    font-weight="bold"
+                    fill="#78350F"
+                    text-anchor="middle"
+                  >
+                    W-SHTR-2 (2096 &times; 757 mm)
+                  </text>
+                  <rect
+                    x="8"
+                    y="120"
+                    width="165"
+                    height="52"
+                    fill="#FDE68A"
+                    stroke="#92400E"
+                    stroke-width="1"
+                  />
+                  <text
+                    x="90"
+                    y="149"
+                    font-size="9"
+                    font-weight="bold"
+                    fill="#78350F"
+                    text-anchor="middle"
+                  >
+                    W-SHTR-3 (2096 &times; 757 mm)
+                  </text>
+                  <!-- Side Panels -->
+                  <rect
+                    x="178"
+                    y="8"
+                    width="174"
+                    height="44"
+                    fill="#CCFBF1"
+                    stroke="#0F766E"
+                    stroke-width="1"
+                  />
+                  <text
+                    x="265"
+                    y="33"
+                    font-size="9"
+                    font-weight="bold"
+                    fill="#115E59"
+                    text-anchor="middle"
+                  >
+                    W-SIDE-L (2134 &times; 591 mm)
+                  </text>
+                  <rect
+                    x="178"
+                    y="56"
+                    width="174"
+                    height="44"
+                    fill="#CCFBF1"
+                    stroke="#0F766E"
+                    stroke-width="1"
+                  />
+                  <text
+                    x="265"
+                    y="81"
+                    font-size="9"
+                    font-weight="bold"
+                    fill="#115E59"
+                    text-anchor="middle"
+                  >
+                    W-SIDE-R (2134 &times; 591 mm)
+                  </text>
+                  <!-- Shelves & Offcut -->
+                  <rect
+                    x="178"
+                    y="104"
+                    width="110"
+                    height="68"
+                    fill="#E2E8F0"
+                    stroke="#475569"
+                    stroke-width="1"
+                  />
+                  <text
+                    x="233"
+                    y="141"
+                    font-size="8.5"
+                    font-weight="bold"
+                    fill="#1E293B"
+                    text-anchor="middle"
+                  >
+                    Shelves (3.5mm Kerf)
+                  </text>
+                  <rect
+                    x="292"
+                    y="104"
+                    width="60"
+                    height="68"
+                    fill="#FFFFFF"
+                    stroke="#0D9488"
+                    stroke-dasharray="3 2"
+                    stroke-width="1"
+                  />
+                  <text
+                    x="322"
+                    y="141"
+                    font-size="8"
+                    font-weight="bold"
+                    fill="#0D9488"
+                    text-anchor="middle"
+                  >
+                    Offcut Saved
+                  </text>
+                </svg>
+              </div>
+              <div
+                class="flex items-center justify-between text-xs text-slate-600"
+              >
+                <span><strong>6 Sheets</strong> 18mm BWP Used</span>
+                <span
+                  >Wastage: <strong class="text-emerald-700">4.2%</strong></span
+                >
+              </div>
+            </div>
+
+            <!-- Right: Carpenter Mobile Queue -->
+            <div
+              class="lg:col-span-3 p-5 bg-slate-50/70 flex flex-col justify-between space-y-4"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <h3 class="text-sm font-bold text-slate-900">
+                    Carpenter Queue
+                  </h3>
+                  <span
+                    class="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-900 text-white"
+                    >EN / &#2980;&#2990;&#3007;&#2996;&#3021; /
+                    &#3221;&#3240;&#3277;&#3240;&#3233;</span
+                  >
+                </div>
+                <div
+                  class="bg-white p-3 rounded-xl border border-slate-200 shadow-sm space-y-2"
+                >
+                  <span
+                    class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-amber-100 text-amber-900"
+                    >Ready to Cut</span
+                  >
+                  <p class="text-xs font-bold text-slate-900">
+                    W-SHTR &bull; Hinged Shutter
+                  </p>
+                  <p class="text-[11px] text-slate-600">
+                    &#2997;&#3006;&#2992;&#3021;&#2975;&#3021;&#2992;&#3019;&#2986;&#3021;
+                    &#2965;&#2980;&#2997;&#3009; &bull;
+                    &#3253;&#3262;&#3248;&#3277;&#3233;&#3277;&#8204;&#3248;&#3275;&#3244;&#3277;
+                    &#3244;&#3262;&#3223;&#3263;&#3250;&#3265;
+                  </p>
+                  <p
+                    class="text-xs font-mono font-bold text-teal-800 bg-teal-50 px-2 py-1 rounded"
+                  >
+                    Saw Cut: 757 &times; 2096 mm
+                  </p>
+                  <button
+                    type="button"
+                    class="w-full py-2 rounded-lg bg-brand-teal text-white text-xs font-bold"
+                  >
+                    &#2997;&#3014;&#2975;&#3021;&#2975;&#2980;&#3021;
+                    &#2980;&#3018;&#2975;&#2969;&#3021;&#2965;&#3009; / Start
+                    Cutting
+                  </button>
+                </div>
+              </div>
+              <div
+                class="text-[11px] text-slate-500 border-t border-slate-200 pt-2.5 flex items-center gap-1.5"
+              >
+                <span class="text-emerald-600 font-bold">&#10003;</span> Client
+                phone &amp; margins hidden from operator
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM VS AARADESK COMPARISON -->
+    <section class="py-20 bg-slate-50 border-y border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+            Stop Running Your Workshop on Disconnected Excel Sheets &amp;
+            WhatsApp Slips
+          </h2>
+          <p class="mt-3 text-slate-600 text-base sm:text-lg">
+            Enter client measurements once and let AaraDesk drive quoting,
+            cutting, dispatch, and GST billing automatically.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Old Way -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-rose-200 shadow-sm"
+          >
+            <div
+              class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-rose-700 bg-rose-50 px-3 py-1 rounded-full mb-4"
+            >
+              The Old Way (Manual Chaos)
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-4">
+              Hours Lost &amp; Plywood Wasted on Every Job
+            </h3>
+            <ul class="space-y-3.5 text-sm sm:text-base text-slate-600">
+              <li class="flex items-start gap-3">
+                <span class="text-rose-500 font-bold mt-0.5">&#10007;</span>
+                <span
+                  >Hours wasted manually subtracting 2mm PVC edge-banding
+                  thickness and shutter reveal gaps in Excel.</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-rose-500 font-bold mt-0.5">&#10007;</span>
+                <span
+                  >Expensive 8&times;4 ft BWP marine ply sheets wasted due to
+                  guesswork cutting layouts and forgotten offcuts.</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-rose-500 font-bold mt-0.5">&#10007;</span>
+                <span
+                  >Carpenters confused by handwritten English slips, causing
+                  costly wrong-size shutter cuts.</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-rose-500 font-bold mt-0.5">&#10007;</span>
+                <span
+                  >Discovering project profit loss only weeks after final site
+                  handover.</span
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- AaraDesk Way -->
+          <div
+            class="bg-slate-900 text-white rounded-2xl p-8 border border-slate-800 shadow-xl"
+          >
+            <div
+              class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-teal-300 bg-teal-950 border border-teal-800 px-3 py-1 rounded-full mb-4"
+            >
+              The AaraDesk Way
+            </div>
+            <h3 class="text-xl font-bold text-white mb-4">
+              One Entry Powers Quote, Saw Cut &amp; Profit
+            </h3>
+            <ul class="space-y-3.5 text-sm sm:text-base text-slate-300">
+              <li class="flex items-start gap-3">
+                <span class="text-teal-400 font-bold mt-0.5">&#10003;</span>
+                <span
+                  >Enter Width &times; Height &times; Depth in Feet/Inches or mm
+                  once; get instant Good/Better/Best client quotes.</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-teal-400 font-bold mt-0.5">&#10003;</span>
+                <span
+                  >Visual 2D 8&times;4 ft sheet nesting diagrams with 3.5mm
+                  blade kerf and wood-grain rotation locks.</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-teal-400 font-bold mt-0.5">&#10003;</span>
+                <span
+                  >Mobile &ldquo;Next-to-Cut&rdquo; queue in English, Tamil
+                  &amp; Kannada with one-tap factory progress updates.</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-teal-400 font-bold mt-0.5">&#10003;</span>
+                <span
+                  >Delivery Challans, CGST/SGST vs. IGST invoices, and live
+                  Quoted vs. Actual net profit per order.</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE FEATURES GRID -->
+    <section id="features" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span
+            class="text-xs font-bold uppercase tracking-widest text-brand-teal"
+            >Built for Indian Modular Businesses</span
+          >
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900">
+            Everything Your Workshop Needs in One Operating System
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Feature 1 -->
+          <div
+            class="p-7 rounded-2xl border border-slate-200 hover:border-teal-300 hover:shadow-lg transition bg-white"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-teal-50 text-brand-teal flex items-center justify-center font-extrabold text-lg mb-5"
+            >
+              01
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">
+              Parametric Zero-CAD Estimator
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Pick Hinged Wardrobes, 2/3-Track Sliding Wardrobes, Modular
+              Kitchens, or Storage Beds. Enter Feet/Inches or mm and generate
+              Economy, Standard &amp; Premium PDF quotes in 60 seconds.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div
+            class="p-7 rounded-2xl border border-slate-200 hover:border-teal-300 hover:shadow-lg transition bg-white"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center font-extrabold text-lg mb-5"
+            >
+              02
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">
+              Auto Edge-Banding Deductions
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Automatically subtracts 0.8mm and 2.0mm PVC edge tape thickness,
+              3mm shutter reveal gaps, and 12.7mm telescopic drawer channel
+              clearances so saw-cut sizes are exact.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div
+            class="p-7 rounded-2xl border border-slate-200 hover:border-teal-300 hover:shadow-lg transition bg-white"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-teal-50 text-brand-teal flex items-center justify-center font-extrabold text-lg mb-5"
+            >
+              03
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">
+              2D 8&times;4 ft Sheet Nesting Optimizer
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Visual guillotine sheet layouts (2440 &times; 1220 mm) with
+              wood-grain rotation locks, 3.5mm panel-saw blade kerf allowance,
+              and leftover offcut reuse tracking.
+            </p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div
+            id="carpenter-queue"
+            class="p-7 rounded-2xl border border-slate-200 hover:border-teal-300 hover:shadow-lg transition bg-white"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center font-extrabold text-lg mb-5"
+            >
+              04
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">
+              Tamil &amp; Kannada Carpenter Queue
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Mobile-first &ldquo;Next-to-Cut&rdquo; priority queue for
+              shop-floor operators with one-tap stage updates (Cutting &rarr;
+              Edge Banding &rarr; Assembly &rarr; Dispatch) while hiding prices
+              and client contacts.
+            </p>
+          </div>
+
+          <!-- Feature 5 -->
+          <div
+            class="p-7 rounded-2xl border border-slate-200 hover:border-teal-300 hover:shadow-lg transition bg-white"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-teal-50 text-brand-teal flex items-center justify-center font-extrabold text-lg mb-5"
+            >
+              05
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">
+              Delivery Challans &amp; Site Handover
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Track multi-truck dispatches, vehicle and driver details, mobile
+              bundle receiving checklists, transit damage flags, and site
+              handover photos.
+            </p>
+          </div>
+
+          <!-- Feature 6 -->
+          <div
+            class="p-7 rounded-2xl border border-slate-200 hover:border-teal-300 hover:shadow-lg transition bg-white"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center font-extrabold text-lg mb-5"
+            >
+              06
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">
+              Indian GST Billing &amp; Live Profit
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Automatic CGST/SGST vs. IGST calculation (SAC 9954 / HSN 9403),
+              booking advance adjustments, vendor POs, and Quoted vs. Actual net
+              profit per project.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS (3 STEPS) -->
+    <section id="how-it-works" class="py-20 bg-slate-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span
+            class="text-xs font-bold uppercase tracking-widest text-teal-400"
+            >Simple 3-Step Workflow</span
+          >
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold">
+            From Site Visit to Factory Floor Without Re-Typing
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-8">
+            <span
+              class="inline-block px-3 py-1 rounded-full bg-brand-teal text-white text-xs font-bold mb-4"
+              >Step 1</span
+            >
+            <h3 class="text-xl font-bold mb-3">Measure &amp; Quote on Site</h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Enter room dimensions in Feet/Inches during your site visit and
+              share a branded Good/Better/Best PDF quote with the homeowner on
+              WhatsApp in minutes.
+            </p>
+          </div>
+
+          <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-8">
+            <span
+              class="inline-block px-3 py-1 rounded-full bg-amber-500 text-slate-950 text-xs font-bold mb-4"
+              >Step 2</span
+            >
+            <h3 class="text-xl font-bold mb-3">
+              Optimize &amp; Cut in Factory
+            </h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Once approved, one click sends edge-deducted cutlists and
+              8&times;4 ft 2D sheet nesting diagrams directly to your
+              carpenter&rsquo;s mobile in English, Tamil, or Kannada.
+            </p>
+          </div>
+
+          <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-8">
+            <span
+              class="inline-block px-3 py-1 rounded-full bg-brand-teal text-white text-xs font-bold mb-4"
+              >Step 3</span
+            >
+            <h3 class="text-xl font-bold mb-3">
+              Dispatch &amp; Track Net Profit
+            </h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Generate Delivery Challans, raise GST stage invoices with advance
+              adjustments, log vendor/site bills, and view your exact net margin
+              on every project.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span
+            class="text-xs font-bold uppercase tracking-widest text-brand-teal"
+            >Transparent INR Pricing</span
+          >
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900">
+            Saving Just 2 Wasted Plywood Sheets Pays for Your Entire Month
+          </h2>
+          <p class="mt-3 text-slate-600">
+            All plans include free TN/KA Master Rate Card setup and 30-day pilot
+            onboarding.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+          <!-- Starter -->
+          <div
+            class="rounded-2xl border border-slate-200 p-8 flex flex-col justify-between bg-white"
+          >
+            <div>
+              <h3 class="text-lg font-bold text-slate-900">Starter</h3>
+              <p class="text-xs text-slate-500 mt-1">
+                For growing interior studios &amp; small workshops
+              </p>
+              <div class="mt-5 flex items-baseline gap-1">
+                <span class="text-4xl font-extrabold text-slate-900"
+                  >&#8377;1,499</span
+                >
+                <span class="text-sm text-slate-500">/month</span>
+              </div>
+              <p class="text-xs text-slate-400 mt-1">
+                or &#8377;14,990/year (2 months free)
+              </p>
+
+              <ul class="mt-7 space-y-3 text-sm text-slate-700">
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span> Up to
+                  3 team users
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span> Up to
+                  8 active projects
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span> Master
+                  Rate Card &amp; Deduction Rules
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span>
+                  Parametric Estimator &amp; PDF Quotes
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span> Basic
+                  Edge-Deducted Cutlist
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span> Indian
+                  GST Invoicing (CGST/SGST &amp; IGST)
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#book-demo"
+              class="mt-8 block w-full py-3 text-center rounded-xl border border-slate-300 hover:border-slate-900 font-bold text-sm text-slate-900 transition"
+            >
+              Start 30-Day Free Pilot
+            </a>
+          </div>
+
+          <!-- Growth (Most Popular) -->
+          <div
+            class="rounded-2xl border-2 border-brand-teal p-8 flex flex-col justify-between bg-teal-50/30 shadow-xl relative"
+          >
+            <span
+              class="absolute -top-3.5 right-6 bg-brand-teal text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full"
+            >
+              Most Popular
+            </span>
+            <div>
+              <h3 class="text-lg font-bold text-slate-900">Growth</h3>
+              <p class="text-xs text-slate-600 mt-1">
+                Complete quote-to-factory OS for active modular workshops
+              </p>
+              <div class="mt-5 flex items-baseline gap-1">
+                <span class="text-4xl font-extrabold text-slate-900"
+                  >&#8377;2,999</span
+                >
+                <span class="text-sm text-slate-600">/month</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">
+                or &#8377;29,990/year (2 months free)
+              </p>
+
+              <ul class="mt-7 space-y-3 text-sm text-slate-800">
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span> Up to
+                  10 users &amp; <strong>Unlimited Projects</strong>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span>
+                  <strong>2D 8&times;4 ft Sheet Nesting Optimizer</strong>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span>
+                  <strong
+                    >Carpenter Queue (English, Tamil &amp; Kannada)</strong
+                  >
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span>
+                  Delivery Challans + Site Handover Photos
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span>
+                  Project Expense &amp; Live Net Profit Dashboard
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span> Vendor
+                  Purchase Orders &amp; BOM
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#book-demo"
+              class="mt-8 block w-full py-3.5 text-center rounded-xl bg-brand-teal hover:bg-brand-tealDark font-bold text-sm text-white shadow-md transition"
+            >
+              Start 30-Day Free Pilot
+            </a>
+          </div>
+
+          <!-- Factory Pro -->
+          <div
+            class="rounded-2xl border border-slate-200 p-8 flex flex-col justify-between bg-white"
+          >
+            <div>
+              <h3 class="text-lg font-bold text-slate-900">Factory Pro</h3>
+              <p class="text-xs text-slate-500 mt-1">
+                For high-volume modular factories &amp; multi-branch teams
+              </p>
+              <div class="mt-5 flex items-baseline gap-1">
+                <span class="text-4xl font-extrabold text-slate-900"
+                  >&#8377;5,999</span
+                >
+                <span class="text-sm text-slate-500">/month</span>
+              </div>
+              <p class="text-xs text-slate-400 mt-1">
+                or &#8377;59,990/year (2 months free)
+              </p>
+
+              <ul class="mt-7 space-y-3 text-sm text-slate-700">
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span>
+                  Unlimited users &amp; unlimited projects
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span>
+                  <strong>Offcut / Leftover Sheet Reuse Engine</strong>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span>
+                  Interactive Client Quote Approval Portal
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span> Custom
+                  Parametric Formula Builder
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span>
+                  Thermal QR Panel Stickers
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="text-brand-teal font-bold">&#10003;</span>
+                  Multi-Branch Warehouse Stock Ledger
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#book-demo"
+              class="mt-8 block w-full py-3 text-center rounded-xl border border-slate-300 hover:border-slate-900 font-bold text-sm text-slate-900 transition"
+            >
+              Book Factory Walkthrough
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="py-20 bg-slate-50 border-t border-slate-200">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-extrabold text-slate-900">
+            Frequently Asked Questions
+          </h2>
+        </div>
+
+        <div class="space-y-4">
+          <div class="bg-white p-6 rounded-xl border border-slate-200">
+            <h3 class="font-bold text-slate-900">
+              Do my carpenters need to know English or computers?
+            </h3>
+            <p class="mt-2 text-sm text-slate-600">
+              No. Carpenters open a simple mobile screen with Tamil
+              (&#2980;&#2990;&#3007;&#2996;&#3021;), Kannada
+              (&#3221;&#3240;&#3277;&#3240;&#3233;), and English part labels,
+              clear saw-cut dimensions, and big one-tap status buttons.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl border border-slate-200">
+            <h3 class="font-bold text-slate-900">
+              Do I need AutoCAD or a full-time CAD designer?
+            </h3>
+            <p class="mt-2 text-sm text-slate-600">
+              No. AaraDesk uses built-in parametric carpentry rules tailored for
+              Indian modular construction. Any designer, site engineer, or owner
+              can generate quotes and cutlists in 60 seconds.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl border border-slate-200">
+            <h3 class="font-bold text-slate-900">
+              How fast can we start using AaraDesk?
+            </h3>
+            <p class="mt-2 text-sm text-slate-600">
+              We pre-load standard Indian plywood, laminate, and hardware
+              rates—or import your own rate sheet for free during onboarding—so
+              you generate your first quote and cutlist within minutes.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl border border-slate-200">
+            <h3 class="font-bold text-slate-900">
+              Does it support Indian GST and advance receipt adjustments?
+            </h3>
+            <p class="mt-2 text-sm text-slate-600">
+              Yes. AaraDesk automatically splits intra-state CGST + SGST or
+              inter-state IGST (SAC 9954 / HSN 9403) based on your
+              client&rsquo;s site state code and deducts booking advances from
+              subsequent stage invoices.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO / PILOT BOOKING FORM -->
+    <section id="book-demo" class="py-20 bg-white">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl">
+          <div class="text-center mb-8">
+            <span
+              class="inline-block px-3 py-1 rounded-full bg-teal-950 border border-teal-700 text-teal-300 text-xs font-bold mb-3"
+            >
+              30-Day Free Workshop Pilot
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold">
+              Ready to Cut Plywood Wastage &amp; Quote 5x Faster?
+            </h2>
+            <p class="mt-2 text-sm text-slate-300">
+              Share your details below. We will test AaraDesk on one of your
+              live wardrobe or kitchen sizes and set up your rate card for free.
+            </p>
+          </div>
+
+          <form id="pilotForm" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5"
+                  >Workshop / Studio Name *</label
+                >
+                <input
+                  type="text"
+                  name="workshop_name"
+                  required
+                  placeholder="e.g., Sri Lakshmi Modular Works"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-teal-400"
+                />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5"
+                  >Your Name *</label
+                >
+                <input
+                  type="text"
+                  name="owner_name"
+                  required
+                  placeholder="e.g., Karthik"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-teal-400"
+                />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5"
+                  >Email Address *</label
+                >
+                <input
+                  type="email"
+                  name="owner_email"
+                  required
+                  placeholder="you@workshop.com"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-teal-400"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5"
+                  >WhatsApp Number *</label
+                >
+                <input
+                  type="tel"
+                  name="whatsapp_number"
+                  required
+                  pattern="[0-9]{10}"
+                  inputmode="numeric"
+                  maxlength="10"
+                  placeholder="9842200000"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-teal-400"
+                />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5"
+                  >City *</label
+                >
+                <input
+                  type="text"
+                  name="city"
+                  required
+                  placeholder="Chennai / Bengaluru / Coimbatore"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-teal-400"
+                />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5"
+                  >Workshop Team Size</label
+                >
+                <select
+                  name="team_size"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-teal-400"
+                >
+                  <option value="1-5">1 – 5 Staff</option>
+                  <option value="6-15" selected>6 – 15 Staff</option>
+                  <option value="15+">15+ Staff</option>
+                </select>
+              </div>
+            </div>
+
+            <button
+              id="submitPilotLead"
+              type="submit"
+              class="w-full py-4 rounded-xl bg-brand-teal hover:bg-brand-tealDark text-white font-bold text-base shadow-lg transition cursor-pointer"
+            >
+              Book Free 15-Min Live Demo &amp; 30-Day Pilot
+            </button>
+
+            <p
+              id="formError"
+              class="hidden text-center text-sm font-semibold text-red-200 bg-red-950/80 border border-red-700 rounded-xl p-3"
+            ></p>
+
+            <p
+              id="formSuccess"
+              class="hidden text-center text-sm font-semibold text-teal-300 bg-teal-950/80 border border-teal-700 rounded-xl p-3"
+            >
+              Thank you! Your pilot request for AaraDesk has been recorded. Our
+              onboarding specialist will message you on WhatsApp shortly.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6"
+      >
+        <div>
+          <div
+            class="flex items-center gap-2 text-white font-extrabold text-lg"
+          >
+            <span class="w-3 h-3 rounded-sm bg-brand-teal inline-block"></span>
+            AaraDesk
+          </div>
+          <p class="text-xs text-slate-400 mt-1">
+            Precision Workshop OS for Indian Modular Furniture Manufacturers
+            &amp; Interior Contractors.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6 text-xs font-medium">
+          <a href="#features" class="hover:text-white transition">Features</a>
+          <a href="#how-it-works" class="hover:text-white transition"
+            >How It Works</a
+          >
+          <a href="#pricing" class="hover:text-white transition">Pricing</a>
+          <a href="#book-demo" class="hover:text-white transition">Contact</a>
+        </div>
+
+        <p class="text-xs text-slate-500">
+          &copy; 2026 AaraDesk (aaradesk.com). All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const pilotForm = document.getElementById("pilotForm");
+      const submitPilotLead = document.getElementById("submitPilotLead");
+      const formSuccess = document.getElementById("formSuccess");
+      const formError = document.getElementById("formError");
+      const apiUrl =
+        document.querySelector('meta[name="aaradesk-api-url"]')?.content ||
+        "https://api.aaradesk.com/v1";
+
+      pilotForm.addEventListener("submit", async function (event) {
+        event.preventDefault();
+        formSuccess.classList.add("hidden");
+        formError.classList.add("hidden");
+
+        const formData = new FormData(pilotForm);
+        const payload = {
+          workshop_name: String(formData.get("workshop_name")).trim(),
+          owner_name: String(formData.get("owner_name")).trim(),
+          owner_email: String(formData.get("owner_email")).trim(),
+          whatsapp_number: String(formData.get("whatsapp_number")).replace(/\D/g, ""),
+          city: String(formData.get("city")).trim(),
+          team_size: String(formData.get("team_size")),
+        };
+
+        submitPilotLead.disabled = true;
+        submitPilotLead.textContent = "Submitting...";
+
+        try {
+          const response = await fetch(`${apiUrl}/public/pilot-leads`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          });
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok) {
+            throw new Error(result.message || "We could not submit your request.");
+          }
+          formSuccess.classList.remove("hidden");
+          pilotForm.reset();
+        } catch (error) {
+          formError.textContent =
+            error.message || "We could not submit your request. Please try again.";
+          formError.classList.remove("hidden");
+        } finally {
+          submitPilotLead.disabled = false;
+          submitPilotLead.textContent =
+            "Book Free 15-Min Live Demo & 30-Day Pilot";
+        }
+      });
+    </script>
+  </body>
+</html>
